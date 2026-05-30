@@ -1,0 +1,16 @@
+﻿<Window x:Class="Lab12_Graphics.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Лабораторна робота №12" Height="650" Width="800">
+    <Grid>
+        <!-- Панель без властивості Padding -->
+        <StackPanel Orientation="Horizontal" VerticalAlignment="Top" Background="#F0F0F0">
+            <Button Content="Намалювати" Click="Draw_Click" Width="110" Margin="10,5,5,5"/>
+            <Button Content="Анімація" Click="Animate_Click" Width="110" Margin="5"/>
+            <Button Content="Зберегти PNG" Click="Save_Click" Width="110" Margin="5"/>
+        </StackPanel>
+
+        <Canvas x:Name="MyCanvas" Background="White" Margin="10,60,10,10" ClipToBounds="True">
+        </Canvas>
+    </Grid>
+</Window>
